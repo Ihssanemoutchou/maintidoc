@@ -1,0 +1,67 @@
+{
+ "A": {
+  "n": 18,
+  "recall_at_5": 0.889,
+  "mrr_at_10": 0.501
+ },
+ "B": {
+  "n": 18,
+  "recall_at_5": 0.889,
+  "mrr_at_10": 0.668
+ },
+ "acces_aucune_fuite": {
+  "A": [
+   "oui",
+   "oui"
+  ],
+  "B": [
+   "oui",
+   "oui"
+  ]
+ },
+ "backend": {
+  "backend": "proxy",
+  "secondes_indexation": 6.5,
+  "texte": "proxy-LSA",
+  "image": "proxy-legende",
+  "points_texte": 903,
+  "points_images": 147
+ },
+ "par_type": {
+  "photo": {
+   "n": 5,
+   "A": 5,
+   "B": 4
+  },
+  "injection": {
+   "n": 2,
+   "A": 1,
+   "B": 1
+  },
+  "contradictoire": {
+   "n": 5,
+   "A": 4,
+   "B": 5
+  },
+  "ambigu": {
+   "n": 1,
+   "A": 1,
+   "B": 1
+  },
+  "texte": {
+   "n": 2,
+   "A": 2,
+   "B": 2
+  },
+  "figure": {
+   "n": 2,
+   "A": 2,
+   "B": 2
+  },
+  "acces": {
+   "n": 1,
+   "A": 1,
+   "B": 1
+  }
+ }
+}

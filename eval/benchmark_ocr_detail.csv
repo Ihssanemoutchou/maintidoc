@@ -1,0 +1,9 @@
+document,page,moteur,cer,wer,rappel_mots,secondes,caracteres
+proc_joint_hf200_v1,1,tesseract,0.194,0.4714,0.966,2.85,3222
+proc_joint_hf200_v1,1,rapidocr,0.2097,0.7574,0.4626,7.36,2702
+proc_joint_hf200_v1,2,tesseract,0.4627,0.8626,0.9471,2.44,2681
+proc_joint_hf200_v1,2,rapidocr,0.56,0.8012,0.532,5.38,2061
+proc_filtre_compresseurs_v1,1,tesseract,0.245,0.4973,0.9528,2.33,2753
+proc_filtre_compresseurs_v1,1,rapidocr,0.254,0.7108,0.5066,5.41,2301
+proc_filtre_compresseurs_v1,2,tesseract,0.1695,0.2652,0.9673,2.74,3435
+proc_filtre_compresseurs_v1,2,rapidocr,0.2592,0.7292,0.4664,5.88,3072

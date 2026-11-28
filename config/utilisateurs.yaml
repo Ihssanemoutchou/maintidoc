@@ -1,0 +1,7 @@
+# Utilisateurs fictifs de démonstration (le contrôle d'accès repose sur les groupes de l'inventaire)
+utilisateurs:
+  tech_pompes:        {groupes: [techniciens_pompes]}
+  tech_compresseurs:  {groupes: [techniciens_compresseurs]}
+  responsable:        {groupes: [responsables]}
+  expert_confidentiel: {groupes: [techniciens_compresseurs, maintenance_confidentiel]}
+  invite:             {groupes: []}

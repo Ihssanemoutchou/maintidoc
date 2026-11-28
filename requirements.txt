@@ -1,0 +1,19 @@
+# Versions figées (testées avec Python 3.13). Les modèles ci-dessous sont facultatifs (backend "reel") et à installer sur la machine de l'équipe.
+pymupdf==2.2
+qdrant-client==1.20.0
+PyYAML==6.0.3
+scikit-learn==1.9.1
+pytesseract==0.3.13
+rapidocr-onnxruntime==1.2.3
+fastapi==0.165.0
+uvicorn==0.54.0
+httpx==0.29.0
+python-multipart==0.0.32
+pydantic==2.13.5
+streamlit==1.67.0
+joblib==1.6.0
+numpy==2.5.3
+pandas==3.0.5
+pillow==12.3.0
+matplotlib==3.11.2
+pytest==9.1.1

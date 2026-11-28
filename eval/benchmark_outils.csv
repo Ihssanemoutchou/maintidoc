@@ -1,0 +1,7 @@
+composant,option,qualite,temps,memoire,licence,decision,statut_mesure
+OCR,Tesseract 5 (fra),96 % des mots retrouvés ; CER 27 % (4 pages scannées),2.6 s/page,206 Mo (pic),Apache 2.0,"Retenu (français, accents)",mesuré
+OCR,RapidOCR (ONNX),49 % des mots retrouvés ; CER 32 % (4 pages scannées),6.0 s/page,1668 Mo (pic),Apache 2.0,Écarté (modèles par défaut non entraînés pour le français),mesuré
+Encodeur texte-image,"Remplacement hors ligne (légende LSA, pas un vrai modèle visuel)",7 éléments visuels attendus retrouvés sur 7 (recherche par texte seul),2 s pour le corpus,342 Mo (pic),BSD-3 (scikit-learn),Validation du pipeline uniquement,mesuré
+Encodeur texte-image,OpenCLIP xlm-roberta-base-ViT-B-32 (laion5b),à mesurer,à mesurer,à mesurer,MIT (à confirmer sur la fiche du modèle),à décider après mesure,NON MESURÉ : modèles HuggingFace inaccessibles depuis l'environnement de rédaction ; relancer avec --encodeurs
+Encodeur texte-image,ST clip-ViT-B-32 + multilingual-v1,à mesurer,à mesurer,à mesurer,Apache 2.0 (à confirmer sur la fiche du modèle),à décider après mesure,NON MESURÉ : modèles HuggingFace inaccessibles depuis l'environnement de rédaction ; relancer avec --encodeurs
+Encodeur texte-image,"OpenCLIP ViT-B-32 laion2b (anglais, notebook du cours)",à mesurer,à mesurer,à mesurer,MIT (à confirmer sur la fiche du modèle),à décider après mesure,NON MESURÉ : modèles HuggingFace inaccessibles depuis l'environnement de rédaction ; relancer avec --encodeurs
